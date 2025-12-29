@@ -1,0 +1,7 @@
+E001,Ramesh Kumar,Software Engineer,30000
+E002,Sita Devi,HR Manager,35000
+E003,Anil Sharma,Accountant,28000
+E004,Priya Singh,Team Lead,45000
+E005,Rahul Verma,Clerk,20000
+
+E001,Ramesh Kumar,Software Engineer,30000.0
